@@ -1,0 +1,23 @@
+nav{
+    background-color: #11A3A3;
+    min-height: 60;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img{
+    height: 70;
+    width: 70;
+    margin-left: 50px;
+}
+
+.contentNav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    margin-right: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}

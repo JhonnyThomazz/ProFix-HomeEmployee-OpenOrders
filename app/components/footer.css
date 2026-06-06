@@ -1,0 +1,18 @@
+.bottom{
+    background-color: #0C7070;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    align-items: center;
+}
+
+.bottom img{
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+
+.details img{
+    height: 65px;
+}
